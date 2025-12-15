@@ -1,0 +1,25 @@
+Problem 1: Sum of Distinct Elements from Two Sets
+-Description Recap
+
+Given two arrays
+
+Add only elements that appear in one array but not the other
+
+Use arrays and loops (no Set object)
+
+-Example
+
+Set1 = [3, 1, 7, 9]
+Set2 = [2, 4, 1, 9, 3]
+Output = 13   // (7 + 2 + 4)
+
+Problem 2: Dot Product & Orthogonal Vectors
+ Part A: Dot Product Procedure
+
+ Part B: Check if Vectors Are Orthogonal
+
+ Dot Product as a Function
+
+ Modified Orthogonal Check Using Function
+ 
+Calculates dot product and stores result in a variable
